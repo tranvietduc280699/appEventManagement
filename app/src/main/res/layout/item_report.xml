@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="10dp"
+    android:layout_marginBottom="16dp"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <!-- tên sự kiện -->
+
+    <TextView
+        android:id="@+id/textViewEventName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Lễ hội âm nhạc"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <!-- ngày tháng năm -->
+
+    <TextView
+        android:id="@+id/textViewTime"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="12/05/2026"
+        android:textSize="16sp" />
+
+    <!-- địa chỉ -->
+
+    <TextView
+        android:id="@+id/textViewLocation"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Hà Nội"
+        android:textSize="16sp" />
+
+    <!-- mã sự kiện -->
+
+    <TextView
+        android:id="@+id/textViewCodeTicket"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Mã: HT001"
+        android:textSize="16sp" />
+
+    <!-- tổng vé -->
+
+    <TextView
+        android:id="@+id/textViewTicketSum"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Tổng vé: 100"
+        android:textSize="16sp" />
+
+    <!-- vé còn lại -->
+
+    <TextView
+        android:id="@+id/textViewRemainingTicket"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Vé còn lại: 35"
+        android:textSize="16sp" />
+
+    <!-- tổng người tham gia -->
+
+    <TextView
+        android:id="@+id/textViewParticipantCount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Người tham gia: 65"
+        android:textSize="16sp" />
+
+    <!-- xem participant -->
+
+    <TextView
+        android:id="@+id/textViewViewParticipant"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end"
+        android:layout_marginTop="8dp"
+        android:padding="8dp"
+        android:text="👥 Xem người tham gia"
+        android:textColor="#1976D2"
+        android:textStyle="bold"
+        android:textSize="16sp"/>
+
+    <!-- danh sách participant -->
+
+    <ListView
+        android:id="@+id/textViewListParticipant"
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        android:visibility="gone"/>
+
+</LinearLayout>
